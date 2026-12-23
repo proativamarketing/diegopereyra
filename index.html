@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#100E0C">
+<meta name="format-detection" content="telephone=no">
+<script>document.documentElement.className += ' js';</script>
+<title>Diego Pereyra | Filmmaker de Casamentos</title>
+<meta name="description" content="Filmes de casamento com emoção e estética refinada. Casamentos, 15 anos e eventos registrados como cinema.">
+<meta property="og:title" content="Diego Pereyra | Filmmaker de Casamentos">
+<meta property="og:description" content="O seu casamento dura um dia. O filme dura a vida inteira.">
+<meta property="og:url" content="https://diegopereyravideomaker.com.br/">
+<meta property="og:image" content="https://diegopereyravideomaker.com.br/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="luz" aria-hidden="true"></canvas>
+<div class="grain"></div>
+<div class="progress" id="progress"></div>
+
+<div class="loader" id="loader">
+  <div class="logo-mark">
+    <span class="l1">diego</span><span class="l2">pereyra</span><span class="bar"></span><span class="l3">FILMMAKER</span>
+  </div>
+  <div class="loader-bar"><i></i></div>
+</div>
+
+<header id="header">
+  <a href="#topo" class="logo-mark">
+    <span class="l1">diego</span><span class="l2">pereyra</span><span class="bar"></span><span class="l3">FILMMAKER</span>
+  </a>
+  <div class="hgroup">
+    <button class="sound" id="sound" type="button" aria-label="Ativar som dos vídeos">
+      <svg id="soundIcon" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 010 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" opacity=".45"/></svg>
+    </button>
+    <a class="nav-ig" href="https://instagram.com/diegopereyravideo_maker" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+      <span>Instagram</span>
+    </a>
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="hero" id="topo">
+  <div class="wrap">
+    <p class="hero-kick"><span class="dot"></span><span><span class="rec-lbl">REC</span> Filmmaker de casamentos</span></p>
+    <h1 class="display" id="heroTitle">Tem um dia<br>que não volta.<br><span class="gold">Eu filmo esse dia.</span></h1>
+    <div class="hero-lado">
+    <p class="lead hero-sub">A valsa, o olhar do seu pai, a mão tremendo antes do "sim". Tudo isso acontece uma vez só, e depois só existe se alguém tiver filmado.</p>
+    <div class="hero-cta">
+      <a class="btn btn-line" href="#formulario">
+        <span class="bola"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 01-4-3.5c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-1 1-1.2 2.3-.5 3.7a13 13 0 005 5c2.4 1 2.6.8 3.1.8s1.8-.7 2-1.4.2-1.3.2-1.4-.2-.2-.4-.3z"/></svg></span>
+        <span class="txt">Consultar minha data</span>
+      </a>
+    </div>
+    </div>
+  </div>
+
+
+</section>
+
+<!-- ======================= VÍDEO HORIZONTAL (2ª seção) ======================= -->
+<section class="filme" id="filme">
+  <div class="wrap">
+    <div class="filme-head">
+      <div class="eyebrow c rv">O filme</div>
+      <h2 class="h2 rv d1">Assim começa. <span class="thin ital gold">Muito antes do altar.</span></h2>
+      <p class="lead rv d2">Um pré-wedding na praia, em Punta del Este. O mesmo olhar e o mesmo cuidado que eu levo para o dia do casamento.</p>
+    </div>
+
+    <div class="fwrap rv">
+      <div class="tela">
+      <video data-src="video/prewedding-praia.mp4" poster="img/capa-prewedding.jpg"
+             autoplay muted loop playsinline webkit-playsinline preload="auto"></video>
+        <button class="play" type="button" aria-label="Tocar vídeo"><svg viewBox="0 0 24 24"><path d="M7 4.500v15l12.500-7.500z"/></svg></button>
+  <div class="hint" id="hint">
+    <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/></svg>
+    Toque para ouvir
+  </div>
+      </div>
+      <div class="fcap"><div class="t">Pré-wedding na praia</div><div class="s">Punta del Este</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= MANIFESTO ======================= -->
+<section class="manifesto">
+  <div class="wrap">
+    <p class="mline rv" data-words>O seu casamento</p>
+    <p class="mline soft rv d1" data-words>dura um dia.</p>
+    <p class="mline rv d2" data-words>O filme dura <span class="gold">a vida inteira.</span></p>
+    <p class="lead rv d3">Daqui a vinte anos ninguém vai lembrar da cor dos guardanapos. Mas alguém vai colocar esse vídeo para tocar numa sala cheia, e todo mundo vai ficar em silêncio.</p>
+  </div>
+</section>
+
+<!-- ======================= ESPECIALISTA ======================= -->
+<section class="spec">
+  <div class="wrap">
+    <div class="eyebrow rv">Especialista em casamentos</div>
+    <h2 class="h2 rv d1">Casamento não é <br>mais um evento. <br><span class="thin ital">É o único dia</span> <br>em que todo mundo <br>que te ama está <br>na mesma sala.</h2>
+    <p class="lead rv d2">É por isso que eu me dediquei a esse dia. Não filmo de tudo um pouco: eu filmo casamentos, e trago para as festas de 15 e para os outros eventos o mesmo olhar que aprendi neles.</p>
+  </div>
+</section>
+
+<!-- ======================= VÍDEOS VERTICAIS ======================= -->
+<section class="verts" id="filmes">
+  <div class="wrap">
+    <div class="verts-head">
+      <div class="eyebrow c rv">No dia</div>
+      <h2 class="h2 rv d1">E assim <span class="thin ital gold">termina.</span></h2>
+      <p class="lead rv d2">O abraço de quem acabou de se casar, quando a festa já está no fim.</p>
+    </div>
+
+    <div class="rv" id="vgrid">
+      <article class="vcard">
+        <div class="tela">
+        <video data-src="video/noivos-fim-da-noite.mp4" poster="img/capa-noivos.jpg"
+               autoplay muted loop playsinline webkit-playsinline preload="none"></video>
+        <button class="play" type="button" aria-label="Tocar vídeo"><svg viewBox="0 0 24 24"><path d="M7 4.500v15l12.500-7.500z"/></svg></button>
+        </div>
+        <div class="vcap"><div class="t">O abraço do fim da noite</div><div class="s">Casamento</div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= EMOÇÃO ======================= -->
+<section class="feel">
+  <div class="wrap">
+    <div class="eyebrow rv">O que você leva para casa</div>
+    <h2 class="h2 rv d1">Três coisas que <br><span class="thin">só o vídeo devolve.</span></h2>
+    <div class="feel-grid">
+      <article class="fcard rv">
+        <h3 class="h3">A voz</h3>
+        <p>Foto nenhuma guarda o som. O jeito que ele travou no meio dos votos, a risada da sua avó, o grito quando vocês entraram na pista. A voz é a primeira coisa que a memória perde, e a única que o vídeo devolve inteira.</p>
+      </article>
+      <article class="fcard rv">
+        <h3 class="h3">O que você não viu</h3>
+        <p>Você vai estar ocupada sendo a noiva. Não vai ver o pai chorando no fundo, os amigos se abraçando lá atrás, a mesa que não parou de rir. Eu vejo e guardo tudo para você assistir depois, com calma.</p>
+      </article>
+      <article class="fcard rv">
+        <h3 class="h3">O dia inteiro de volta</h3>
+        <p>Não um resumo. Um filme com começo, meio e fim, no ritmo em que a noite aconteceu. Para assistir no primeiro aniversário de casamento, no décimo, e no dia em que seus filhos pedirem para ver.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= DIEGO ======================= -->
+<section class="who">
+  <div class="wrap">
+    <div class="who-grid">
+      <div class="who-id rv">
+      <div class="who-photo">
+        <img src="img/diego-pereyra.jpg" alt="Diego Pereyra, filmmaker de casamentos, com sua câmera">
+      </div>
+      <div class="who-tag"><b>Diego Pereyra</b><span>Filmmaker</span></div>
+      </div>
+      <div class="who-txt">
+        <div class="eyebrow rv d1">Quem vai filmar o seu dia</div>
+        <h2 class="h2 rv d2">Eu não cubro <br>eventos. <br><span class="thin ital gold">Eu leio salas.</span></h2>
+        <p class="lead rv d3">O melhor take quase nunca é o combinado. É a avó que se emociona na terceira música, o noivo que respira fundo antes de entrar, as amigas que se jogam na pista achando que ninguém está olhando. Meu trabalho é estar no lugar certo quando isso acontece.</p>
+        <p class="sig rv d4">"Se emocionou ao assistir? Então meu trabalho está feito."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FORMULÁRIO ======================= -->
+<section class="form-sec" id="formulario">
+  <div class="wrap">
+    <div class="form-head">
+      <div class="eyebrow c rv">Consulta de data</div>
+      <h2 class="h2 rv d1">Sua data ainda <br>está livre. <span class="thin ital gold">Por enquanto.</span></h2>
+      <p class="lead rv d2">Preencha em 20 segundos. Eu confirmo a disponibilidade e já te respondo no WhatsApp.</p>
+    </div>
+
+    <form id="lead" novalidate class="rv d3">
+      <div class="field" id="f-nome">
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Como posso te chamar?" autocomplete="name" required>
+        <span class="err">Me diz seu nome.</span>
+      </div>
+
+      <div class="field" id="f-fone">
+        <label for="fone">Seu WhatsApp</label>
+        <input type="tel" id="fone" name="fone" placeholder="(00) 00000-0000" autocomplete="tel" inputmode="tel" required>
+        <span class="err">Preciso de um número válido para te responder.</span>
+      </div>
+
+      <div class="row2">
+        <div class="field" id="f-evento">
+          <label for="evento">Tipo de evento</label>
+          <select id="evento" name="evento" required>
+            <option value="">Selecione</option>
+            <option value="Casamento">Casamento</option>
+            <option value="Festa de 15 anos">Festa de 15 anos</option>
+            <option value="Outro evento">Outro evento</option>
+          </select>
+          <span class="err">Escolha uma opção.</span>
+        </div>
+
+        <div class="field vazio" id="f-data">
+          <label for="data">Data do evento</label>
+          <input type="date" id="data" name="data" required>
+          <span class="err">Informe a data.</span>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-wa">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 01-4-3.5c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-1 1-1.2 2.3-.5 3.7a13 13 0 005 5c2.4 1 2.6.8 3.1.8s1.8-.7 2-1.4.2-1.3.2-1.4-.2-.2-.4-.3z"/></svg>
+        Enviar e falar no WhatsApp
+      </button>
+      <p class="form-priv">O WhatsApp do Diego abre com tudo preenchido. Seus dados servem para responder ao seu pedido. Veja a <a class="plink" href="#privacidade" data-priv>Política de Privacidade</a>.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="logo-mark">
+    <span class="l1">diego</span><span class="l2">pereyra</span><span class="bar"></span><span class="l3">FILMMAKER</span>
+  </div>
+  <div class="socials">
+    <a class="soc soc-ig" href="https://instagram.com/diegopereyravideo_maker" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+      @diegopereyravideo_maker
+    </a>
+    <a class="soc soc-wa" href="https://wa.me/5555984198454?text=Ol%C3%A1%2C%20quero%20consultar%20a%20data%20dispon%C3%ADvel." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 01-4-3.5c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-1 1-1.2 2.3-.5 3.7a13 13 0 005 5c2.4 1 2.6.8 3.1.8s1.8-.7 2-1.4.2-1.3.2-1.4-.2-.2-.4-.3z"/></svg>
+      +55 55 98419-8454
+    </a>
+  </div>
+  <a class="plink foot-priv" href="#privacidade" data-priv>Política de Privacidade</a>
+  <small>Todos os direitos reservados</small>
+</footer>
+
+<!-- WhatsApp flutuante -->
+<a class="fab off" id="fab" href="https://wa.me/5555984198454?text=Ol%C3%A1%2C%20quero%20consultar%20a%20data%20dispon%C3%ADvel." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.1-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2z"/><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 01-4-3.5c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-1 1-1.2 2.3-.5 3.7a13 13 0 005 5c2.4 1 2.6.8 3.1.8s1.8-.7 2-1.4.2-1.3.2-1.4-.2-.2-.4-.3z"/></svg>
+</a>
+
+<!-- ======================= POLÍTICA DE PRIVACIDADE =======================
+     Abre por cima da página. Link direto: seusite.com/#privacidade -->
+<dialog class="priv" id="privacidade" aria-labelledby="privTitulo">
+  <div class="priv-bar">
+    <div class="logo-mark"><span class="l1">diego</span><span class="l2">pereyra</span></div>
+    <button class="priv-x" id="privFechar" type="button">Fechar</button>
+  </div>
+  <div class="priv-body">
+    <h2 id="privTitulo" tabindex="-1">Política de Privacidade</h2>
+    <p class="upd">Atualizada em 22 de dezembro de 2026</p>
+
+    <h3>1. Quem cuida dos seus dados</h3>
+    <p>Diego Pereyra, filmmaker de casamentos, é o responsável (controlador) pelos dados enviados por este site. Para qualquer assunto sobre privacidade, fale pelo WhatsApp <a href="https://wa.me/5555984198454?text=Ol%C3%A1%2C%20Diego.%20Quero%20falar%20sobre%20meus%20dados%20pessoais." target="_blank" rel="noopener">+55 55 98419-8454</a>.</p>
+
+    <h3>2. Quais dados eu peço</h3>
+    <p>No formulário de consulta de data, você informa:</p>
+    <ul><li>seu nome;</li><li>seu número de WhatsApp;</li><li>o tipo de evento;</li><li>a data do evento.</li></ul>
+    <p>O formulário não grava nada neste site. Ao tocar em "Enviar e falar no WhatsApp", ele monta uma mensagem com esses dados e abre a conversa comigo no WhatsApp. Eu só recebo a mensagem depois que você a envia por lá.</p>
+
+    <h3>3. Para que eu uso</h3>
+    <ul><li>verificar se a data está livre e te responder;</li><li>preparar uma proposta, se você pedir;</li><li>cuidar do contrato e do atendimento, se fecharmos o trabalho.</li></ul>
+    <p>A base legal é o atendimento a um pedido seu antes de um possível contrato e, depois, a execução desse contrato (art. 7º, V, da Lei nº 13.709/2018, a LGPD). Não vendo seus dados.</p>
+
+    <h3>4. Com quem os dados são compartilhados</h3>
+    <ul><li><b>WhatsApp (Meta):</b> por onde a mensagem é enviada e a conversa acontece, conforme a política de privacidade do próprio aplicativo.</li><li><b>Hospedagem do site:</b> o serviço que mantém a página no ar pode registrar dados técnicos de acesso, como endereço IP, data e hora.</li><li><b>Google Fonts:</b> fornece as letras usadas na página e, para isso, recebe dados técnicos como o endereço IP e o navegador.</li></ul>
+    <p>Essas empresas podem tratar dados fora do Brasil. Também posso compartilhar dados quando a lei ou uma ordem judicial exigir.</p>
+
+    <h3>5. Cookies</h3>
+    <p>O código desta página não cria cookies e não usa ferramentas de publicidade nem de análise de visitas. Ao sair daqui para o WhatsApp ou o Instagram, valem as regras desses serviços.</p>
+
+    <h3>6. Por quanto tempo eu guardo</h3>
+    <p>Guardo a conversa pelo tempo necessário para atender ao seu pedido. Se não fecharmos o trabalho, você pode pedir que eu apague a qualquer momento. Se fecharmos, mantenho os dados durante o contrato e pelos prazos que a lei exigir depois dele.</p>
+
+    <h3>7. Seus direitos</h3>
+    <p>A LGPD (art. 18) garante que você possa, entre outros direitos:</p>
+    <ul><li>confirmar se eu trato seus dados e ter acesso a eles;</li><li>corrigir dados incompletos, errados ou desatualizados;</li><li>pedir o bloqueio ou a eliminação de dados desnecessários ou tratados fora da lei;</li><li>pedir a portabilidade dos dados;</li><li>saber com quem eles foram compartilhados;</li><li>retirar seu consentimento, quando o uso depender dele.</li></ul>
+    <p>Para exercer qualquer um deles, basta me chamar no <a href="https://wa.me/5555984198454?text=Ol%C3%A1%2C%20Diego.%20Quero%20falar%20sobre%20meus%20dados%20pessoais." target="_blank" rel="noopener">WhatsApp</a>. Você também pode apresentar uma reclamação à Agência Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">gov.br/anpd</a>.</p>
+
+    <h3>8. Festas de 15 anos e menores de idade</h3>
+    <p>Se o evento for de uma pessoa menor de 18 anos, o formulário deve ser preenchido pela mãe, pelo pai ou por outro responsável legal.</p>
+
+    <h3>9. Imagens publicadas no site</h3>
+    <p>Se você aparece em uma foto ou vídeo desta página e quer falar sobre o uso da sua imagem, inclusive pedir a retirada, me chame no WhatsApp.</p>
+
+    <h3>10. Mudanças nesta política</h3>
+    <p>Se algo mudar na forma como os dados são usados, este texto será atualizado, com a nova data no topo.</p>
+  </div>
+</dialog>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
